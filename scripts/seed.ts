@@ -336,7 +336,7 @@ async function seed() {
     },
   ]);
 
-  console.log("Seeded AMS sample data:");
+  console.log("Seeded SkyBeyond SiteVisit sample data:");
   console.log(`  houses: ${Object.keys(houses.insertedIds).length}`);
   console.log(`  bedrooms: ${Object.keys(bedrooms.insertedIds).length}`);
   console.log(`  residents: ${Object.keys(residents.insertedIds).length}`);

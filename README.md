@@ -1,4 +1,4 @@
-# AMS — Accommodation Management System
+# SkyBeyond SiteVisit
 
 Minesite visitor accommodation built with **Next.js 16**, **Tailwind CSS v4**, and **MongoDB** (Mongoose).
 
