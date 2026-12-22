@@ -25,15 +25,15 @@ export function AppShell({
             </p>
             <Link href="/apply" className="mt-2 inline-flex items-center gap-3">
               <Image
-                src="/vms-icon.png"
-                alt="VMS"
+                src="/sitevisit-icon.png"
+                alt="SkyBeyond SiteVisit"
                 width={48}
                 height={48}
                 priority
                 className="h-12 w-12 rounded-xl shadow-[0_0_0_1px_rgba(245,158,11,0.25)]"
               />
-              <h1 className="text-3xl font-semibold tracking-tight text-stone-50 sm:text-4xl">
-                VMS
+              <h1 className="text-2xl font-semibold tracking-tight text-stone-50 sm:text-4xl">
+                SkyBeyond SiteVisit
               </h1>
             </Link>
             <p className="mt-2 max-w-xl text-sm text-stone-400">

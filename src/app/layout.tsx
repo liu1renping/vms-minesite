@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "VMS — Visitor Management System",
+  title: "SkyBeyond SiteVisit — Visitor Management System",
   description: "Visitor Management System — visitors, approvals, and property allocations.",
-  applicationName: "VMS",
+  applicationName: "SkyBeyond SiteVisit",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

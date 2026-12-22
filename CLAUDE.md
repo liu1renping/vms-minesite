@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-AMS (Accommodation Management System): a minesite visitor accommodation app. Visitors apply, a GM approves or rejects, then an approved application gets a bedroom in a house. Built with Next.js 16 (App Router, Turbopack), React 19, TypeScript, Tailwind CSS v4, and MongoDB through Mongoose 9. Deployed on Vercel with functions pinned to `syd1` (`vercel.json`).
+SkyBeyond SiteVisit: a minesite visitor accommodation app. Visitors apply, a GM approves or rejects, then an approved application gets a bedroom in a house. Built with Next.js 16 (App Router, Turbopack), React 19, TypeScript, Tailwind CSS v4, and MongoDB through Mongoose 9. Deployed on Vercel with functions pinned to `syd1` (`vercel.json`).
 
 ## Commands
 
